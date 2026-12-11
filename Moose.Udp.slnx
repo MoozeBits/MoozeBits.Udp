@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Src/Moose.Udp/Moose.Udp.csproj" />
+    <Project Path="Src/Moose.Udp.Hosting/Moose.Udp.Hosting.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/Moose.Udp.Tests/Moose.Udp.Tests.csproj" />
+    <Project Path="Tests/Moose.Udp.IntegrationTests/Moose.Udp.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/Samples/">
+    <Project Path="Samples/Moose.Udp.Sample.Contracts/Moose.Udp.Sample.Contracts.csproj" />
+    <Project Path="Samples/Moose.Udp.Sample.Server/Moose.Udp.Sample.Server.csproj" />
+    <Project Path="Samples/Moose.Udp.Sample.Client/Moose.Udp.Sample.Client.csproj" />
+  </Folder>
+</Solution>
