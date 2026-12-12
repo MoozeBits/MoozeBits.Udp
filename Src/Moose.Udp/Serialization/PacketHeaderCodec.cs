@@ -27,7 +27,7 @@ internal class PacketHeaderCodec : IPacketCodec<PacketHeader>
         );
     }
 
-    public void Encode(PacketHeader packet, Span<byte> buffer)
+    public int Encode(PacketHeader packet, Span<byte> buffer)
     {
         if (buffer.Length < EncodedSize)
             throw new ArgumentException("Packet header requires at least 8 bytes.", nameof(buffer));
@@ -40,5 +40,7 @@ internal class PacketHeaderCodec : IPacketCodec<PacketHeader>
         buffer[4] = (byte)packet.FrameKind;
         buffer[5] = packet.ChannelId;
         BinaryPrimitives.WriteUInt16BigEndian(buffer[6..], packet.SequenceNumber);
+
+        return EncodedSize;
     }
 }
