@@ -11,7 +11,7 @@ internal class CborPacketCodec<T> : IPacketCodec<T>
         try
         {
             buffer.CopyTo(rented);
-            return CborSerializer.Deserialize<T>(rented) ??
+            return CborSerializer.Deserialize<T>(rented.AsMemory(0, buffer.Length)) ??
                 throw new FormatException("Null packet is not allowed."); ;
         }
         finally
