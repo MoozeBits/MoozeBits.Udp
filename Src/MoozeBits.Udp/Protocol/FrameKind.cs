@@ -1,4 +1,4 @@
-namespace Moose.Udp.Protocol;
+namespace MoozeBits.Udp.Protocol;
 
 internal enum FrameKind : byte
 {

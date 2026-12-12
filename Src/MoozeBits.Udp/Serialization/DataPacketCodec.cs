@@ -1,6 +1,6 @@
-using Moose.Udp.Protocol;
+using MoozeBits.Udp.Protocol;
 
-namespace Moose.Udp.Serialization;
+namespace MoozeBits.Udp.Serialization;
 
 internal sealed class DataPacketCodec(
     IPacketCodec<PacketHeader> headerCodec,

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Src/MoozeBits.Udp/MoozeBits.Udp.csproj" />
+    <ProjectReference Include="../MoozeBits.Udp.Sample.Contracts/MoozeBits.Udp.Sample.Contracts.csproj" />
+  </ItemGroup>
+</Project>

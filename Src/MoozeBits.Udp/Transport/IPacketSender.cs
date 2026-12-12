@@ -1,4 +1,4 @@
-namespace Moose.Udp.Transport;
+namespace MoozeBits.Udp.Transport;
 
 public interface IPacketSender
 {

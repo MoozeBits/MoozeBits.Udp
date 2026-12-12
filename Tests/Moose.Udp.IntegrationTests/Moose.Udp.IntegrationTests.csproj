@@ -1,9 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup>
-    <IsPackable>false</IsPackable>
-  </PropertyGroup>
-  <ItemGroup>
-    <ProjectReference Include="../../Src/Moose.Udp/Moose.Udp.csproj" />
-    <ProjectReference Include="../../Src/Moose.Udp.Hosting/Moose.Udp.Hosting.csproj" />
-  </ItemGroup>
-</Project>

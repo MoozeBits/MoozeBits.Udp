@@ -1,7 +1,7 @@
 using System.Buffers;
 using Spotflow.Cbor;
 
-namespace Moose.Udp.Serialization;
+namespace MoozeBits.Udp.Serialization;
 
 internal class CborPacketCodec<T> : IPacketCodec<T>
 {

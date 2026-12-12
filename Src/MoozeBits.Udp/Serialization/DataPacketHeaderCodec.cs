@@ -1,7 +1,7 @@
 using System.Buffers.Binary;
-using Moose.Udp.Protocol;
+using MoozeBits.Udp.Protocol;
 
-namespace Moose.Udp.Serialization;
+namespace MoozeBits.Udp.Serialization;
 
 internal class DataPacketHeaderCodec : IPacketCodec<DataPacketHeader>
 {

@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Src/MoozeBits.Udp/MoozeBits.Udp.csproj" />
+    <Project Path="Src/MoozeBits.Udp.Hosting/MoozeBits.Udp.Hosting.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/MoozeBits.Udp.Tests/MoozeBits.Udp.Tests.csproj" />
+    <Project Path="Tests/MoozeBits.Udp.IntegrationTests/MoozeBits.Udp.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/Samples/">
+    <Project Path="Samples/MoozeBits.Udp.Sample.Contracts/MoozeBits.Udp.Sample.Contracts.csproj" />
+    <Project Path="Samples/MoozeBits.Udp.Sample.Server/MoozeBits.Udp.Sample.Server.csproj" />
+    <Project Path="Samples/MoozeBits.Udp.Sample.Client/MoozeBits.Udp.Sample.Client.csproj" />
+  </Folder>
+</Solution>

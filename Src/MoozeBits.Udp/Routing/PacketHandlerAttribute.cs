@@ -1,4 +1,4 @@
-namespace Moose.Udp.Routing;
+namespace MoozeBits.Udp.Routing;
 
 [AttributeUsage(AttributeTargets.Method)]
 public class PacketHandlerAttribute(ushort packetId) : Attribute

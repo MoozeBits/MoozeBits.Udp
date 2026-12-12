@@ -1,4 +1,4 @@
-namespace Moose.Udp.Serialization;
+namespace MoozeBits.Udp.Serialization;
 
 public interface IPacketCodec<T>
 {

@@ -3,6 +3,6 @@
     <IsPackable>false</IsPackable>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../../Src/Moose.Udp/Moose.Udp.csproj" />
+    <ProjectReference Include="../../Src/MoozeBits.Udp/MoozeBits.Udp.csproj" />
   </ItemGroup>
 </Project>
