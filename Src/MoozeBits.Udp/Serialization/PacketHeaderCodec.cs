@@ -3,7 +3,7 @@ using MoozeBits.Udp.Protocol;
 
 namespace MoozeBits.Udp.Serialization;
 
-internal class PacketHeaderCodec : IPacketCodec<PacketHeader>
+public class PacketHeaderCodec : IPacketCodec<PacketHeader>
 {
     public const int EncodedSize = 8;
 

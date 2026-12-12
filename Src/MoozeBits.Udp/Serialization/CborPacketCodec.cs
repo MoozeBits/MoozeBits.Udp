@@ -3,7 +3,7 @@ using Spotflow.Cbor;
 
 namespace MoozeBits.Udp.Serialization;
 
-internal class CborPacketCodec<T> : IPacketCodec<T>
+public class CborPacketCodec<T> : IPacketCodec<T>
 {
     public T Decode(ReadOnlySpan<byte> buffer)
     {

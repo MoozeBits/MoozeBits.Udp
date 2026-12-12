@@ -2,12 +2,12 @@ using MoozeBits.Udp.Protocol;
 
 namespace MoozeBits.Udp.Serialization;
 
-internal sealed class DataPacketCodec(
+public sealed class DataPacketCodec(
     IPacketCodec<PacketHeader> headerCodec,
     IPacketCodec<DataPacketHeader> dataHeaderCodec
-)
+) : IDataPacketCodec
 {
-    public const int HeaderSize = PacketHeaderCodec.EncodedSize + DataPacketHeaderCodec.EncodedSize;
+    public int HeaderSize => PacketHeaderCodec.EncodedSize + DataPacketHeaderCodec.EncodedSize;
 
     public int Encode(
         PacketHeader header,

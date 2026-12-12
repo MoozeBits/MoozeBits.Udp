@@ -1,6 +1,6 @@
 namespace MoozeBits.Udp.Protocol;
 
-internal readonly record struct PacketHeader(
+public readonly record struct PacketHeader(
     byte ChannelId,
     ushort SequenceNumber,
     ushort ProtocolVersion,
