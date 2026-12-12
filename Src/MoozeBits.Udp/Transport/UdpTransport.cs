@@ -21,7 +21,6 @@ public class UdpTransport : ITransport
         if (maxDatagramSize is < 1 or > 65507)
             throw new ArgumentOutOfRangeException(nameof(maxDatagramSize));
 
-        LocalEndPoint = localEndPoint;
         MaxDatagramSize = maxDatagramSize;
         var receiveAddress = localEndPoint.AddressFamily == AddressFamily.InterNetworkV6
             ? IPAddress.IPv6Any
@@ -33,6 +32,7 @@ public class UdpTransport : ITransport
         try
         {
             socket.Bind(localEndPoint);
+            LocalEndPoint = (IPEndPoint)socket.LocalEndPoint!;
         }
         catch
         {

@@ -4,6 +4,7 @@ namespace MoozeBits.Udp.Transport;
 
 public interface ITransport : IDisposable
 {
+    IPEndPoint LocalEndPoint { get; }
     int MaxDatagramSize { get; }
 
     ValueTask SendAsync(

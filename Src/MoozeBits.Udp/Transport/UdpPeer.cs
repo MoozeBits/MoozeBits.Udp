@@ -62,7 +62,8 @@ public sealed class UdpPeer : IPacketSender
             var payloadCapacity = transport.MaxDatagramSize - packetCodec.HeaderSize;
             var payloadLength = codec.Encode(
                 message,
-                buffer.AsSpan(packetCodec.HeaderSize, payloadCapacity));
+                buffer.AsSpan(packetCodec.HeaderSize, payloadCapacity)
+            );
 
             if (payloadLength < 0 || payloadLength > payloadCapacity)
                 throw new InvalidOperationException("Codec returned an invalid payload length.");

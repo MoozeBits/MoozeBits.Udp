@@ -18,6 +18,12 @@ public class PacketRegistry : IPacketRegistry
                 $"{existingHeader.PacketId} and schema version {existingHeader.SchemaVersion}."
             );
 
+        if (messages.TryGetValue(header, out var existingType))
+            throw new InvalidOperationException(
+                $"Packet ID {packetId} with schema version {schemaVersion} " +
+                $"is already registered for type '{existingType}'."
+            );
+
         headers.Add(messageType, header);
         messages.Add(header, messageType);
     }
