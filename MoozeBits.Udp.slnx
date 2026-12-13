@@ -1,7 +1,6 @@
 <Solution>
   <Folder Name="/Src/">
     <Project Path="Src/MoozeBits.Udp/MoozeBits.Udp.csproj" />
-    <Project Path="Src/MoozeBits.Udp.Generators/MoozeBits.Udp.Generators.csproj" />
     <Project Path="Src/MoozeBits.Udp.Hosting/MoozeBits.Udp.Hosting.csproj" />
   </Folder>
   <Folder Name="/Tests/">
